@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0b1d2d;
+  color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero {
+  background: linear-gradient(#000000cc, #000000cc),
+    url("images/festa.jpg") center/cover;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+#contador {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  background: #6a1b9a;
+  padding: 14px 32px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.reverse .grid {
+  direction: rtl;
+}
+
+.reverse .text {
+  direction: ltr;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+}
